@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tong\\Desktop\\Ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\dependencyinjection\\sharedservicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\dependencyinjection\\sharedservicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\logs\\logexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\logs\\logexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\middleware\\listentoapigatewayonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\middleware\\listentoapigatewayonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\middleware\\globalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\middleware\\globalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\responses\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\responses\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\interface\\igeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\interface\\igeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|c:\\users\\tong\\desktop\\ecommerce\\ecommerce.sharedlibrary\\dependencyinjection\\jwtauthscheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406766B4-5974-4E95-9641-629469D95BAD}|Ecommerce.SharedLibrary\\Ecommerce.SharedLibrary.csproj|solutionrelative:ecommerce.sharedlibrary\\dependencyinjection\\jwtauthscheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogException.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Logs\\LogException.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\Logs\\LogException.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Logs\\LogException.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\Logs\\LogException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:31:07.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListenToApiGatewayOnly.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Middleware\\ListenToApiGatewayOnly.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\Middleware\\ListenToApiGatewayOnly.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Middleware\\ListenToApiGatewayOnly.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\Middleware\\ListenToApiGatewayOnly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:30:21.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GlobalException.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Middleware\\GlobalException.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\Middleware\\GlobalException.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Middleware\\GlobalException.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\Middleware\\GlobalException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:29:59.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Responses\\Response.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\Responses\\Response.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Responses\\Response.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\Responses\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:29:12.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Interface\\IGeneric.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\Interface\\IGeneric.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\Interface\\IGeneric.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\Interface\\IGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:28:27.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SharedServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\DependencyInjection\\SharedServiceContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:26:39.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JWTAuthScheme.cs",
+              "DocumentMoniker": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\DependencyInjection\\JWTAuthScheme.cs",
+              "RelativeDocumentMoniker": "Ecommerce.SharedLibrary\\DependencyInjection\\JWTAuthScheme.cs",
+              "ToolTip": "C:\\Users\\Tong\\Desktop\\Ecommerce\\Ecommerce.SharedLibrary\\DependencyInjection\\JWTAuthScheme.cs",
+              "RelativeToolTip": "Ecommerce.SharedLibrary\\DependencyInjection\\JWTAuthScheme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T05:23:17.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

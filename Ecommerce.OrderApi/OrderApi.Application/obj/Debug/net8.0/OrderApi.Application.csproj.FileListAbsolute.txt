@@ -1,0 +1,17 @@
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\OrderApi.Application.deps.json
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\OrderApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\OrderApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.AssemblyInfoInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.AssemblyInfo.cs
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\refint\OrderApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\ref\OrderApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\Ecommerce.SharedLibrary.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\OrderApi.Domain.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\Ecommerce.SharedLibrary.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\bin\Debug\net8.0\OrderApi.Domain.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.Application.csproj.AssemblyReference.cache
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Application\obj\Debug\net8.0\OrderApi.A1672EEC.Up2Date

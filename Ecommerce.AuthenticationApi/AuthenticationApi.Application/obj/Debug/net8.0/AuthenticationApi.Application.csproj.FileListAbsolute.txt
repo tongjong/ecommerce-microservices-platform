@@ -1,0 +1,15 @@
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\bin\Debug\net8.0\AuthenticationApi.Application.deps.json
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\bin\Debug\net8.0\AuthenticationApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\bin\Debug\net8.0\AuthenticationApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.AssemblyInfoInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.AssemblyInfo.cs
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\refint\AuthenticationApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\ref\AuthenticationApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\bin\Debug\net8.0\Ecommerce.SharedLibrary.dll
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\bin\Debug\net8.0\Ecommerce.SharedLibrary.pdb
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\AuthenticationApi.Application.csproj.AssemblyReference.cache
+C:\Users\Tong\Desktop\Ecommerce.AuthenticationApi\AuthenticationApi.Application\obj\Debug\net8.0\Authenti.F26204DC.Up2Date

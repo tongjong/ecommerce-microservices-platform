@@ -1,0 +1,11 @@
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\bin\Debug\net8.0\OrderApi.Domain.deps.json
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\bin\Debug\net8.0\OrderApi.Domain.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\bin\Debug\net8.0\OrderApi.Domain.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.AssemblyInfo.cs
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\refint\OrderApi.Domain.dll
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\OrderApi.Domain.pdb
+C:\Users\Tong\Desktop\Ecommerce.OrderApi\OrderApi.Domain\obj\Debug\net8.0\ref\OrderApi.Domain.dll

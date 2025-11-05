@@ -1,0 +1,17 @@
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.csproj.AssemblyReference.cache
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\ProductApi.Application.deps.json
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\ProductApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\ProductApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\Ecommerce.SharedLibrary.dll
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\ProductApi.Domain.dll
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\Ecommerce.SharedLibrary.pdb
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\bin\Debug\net8.0\ProductApi.Domain.pdb
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.AssemblyInfoInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.AssemblyInfo.cs
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductA.E443A747.Up2Date
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\refint\ProductApi.Application.dll
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ProductApi.Application.pdb
+C:\Users\Tong\Desktop\Ecommerce.ProductApi\ProductApi\obj\Debug\net8.0\ref\ProductApi.Application.dll

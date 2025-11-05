@@ -1,0 +1,3 @@
+ProductApi.Domain\runtimes\win-arm64\native\WebView2Loader.dll
+ProductApi.Domain\runtimes\win-x64\native\WebView2Loader.dll
+ProductApi.Domain\runtimes\win-x86\native\WebView2Loader.dll
